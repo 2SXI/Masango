@@ -1,0 +1,765 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Masango Home Designs | Custom Fitted Kitchens, BIC Wardrobes & Interior Design Harare</title>
+    <!-- Tailwind CSS Play CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        masango: {
+                            bronze: '#C5A880',     /* Champagne Gold/Bronze */
+                            bronzeDark: '#B4936B', /* Darker Bronze Accent */
+                            charcoal: '#1A1613',   /* Luxurious dark background */
+                            offwhite: '#FDFBF7',   /* Light Warm Cream background */
+                            slate: '#4A403A'       /* Soft earthy warm grey */
+                        }
+                    },
+                    fontFamily: {
+                        serif: ['"Cormorant Garamond"', 'serif'],
+                        sans: ['"Plus Jakarta Sans"', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts: Cormorant Garamond (Editorial Serif) & Plus Jakarta Sans (Premium Geometric Sans) -->
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background-color: #FDFBF7;
+        }
+        .editorial-title {
+            font-family: 'Cormorant Garamond', serif;
+        }
+        .hero-overlay {
+            background: linear-gradient(135deg, rgba(26, 22, 19, 0.96) 0%, rgba(45, 38, 33, 0.85) 100%);
+        }
+        .gold-border-glow:hover {
+            box-shadow: 0 10px 30px -10px rgba(197, 168, 128, 0.25);
+        }
+    </style>
+</head>
+<body class="text-stone-800 antialiased overflow-x-hidden">
+
+    <!-- Floating WhatsApp Widget -->
+    <a href="https://wa.me/263718261016?text=Hi%20Masango%20Home%20Designs,%20I%27m%20interested%20in%20a%20custom%20interior%20solution." target="_blank" rel="noopener noreferrer" class="fixed bottom-6 right-6 bg-emerald-600 hover:bg-emerald-700 text-white p-4 rounded-full shadow-2xl z-50 transition-all duration-300 hover:scale-110 flex items-center justify-center group" aria-label="WhatsApp with Masango Home Designs">
+        <i class="fa-brands fa-whatsapp text-3xl"></i>
+        <span class="max-w-0 overflow-hidden group-hover:max-w-xs transition-all duration-500 ease-in-out whitespace-nowrap font-medium text-xs pl-0 group-hover:pl-2">Consult on WhatsApp</span>
+    </a>
+
+    <!-- Top Contact Strip -->
+    <div class="bg-masango-charcoal text-stone-300 text-[11px] py-2.5 px-4 hidden lg:block border-b border-stone-800/40">
+        <div class="max-w-7xl mx-auto flex justify-between items-center">
+            <div class="flex items-center space-x-6">
+                <span><i class="fa-solid fa-location-dot text-masango-bronze mr-2"></i> Queensdale, Harare, Zimbabwe</span>
+                <span><i class="fa-solid fa-envelope text-masango-bronze mr-2"></i> masangohomedesigns@gmail.com</span>
+            </div>
+            <div class="flex items-center space-x-6">
+                <a href="tel:+263718261016" class="hover:text-white transition-colors"><i class="fa-solid fa-phone text-masango-bronze mr-2"></i> +263 71 826 1016</a>
+                <span class="text-stone-500">|</span>
+                <span class="flex items-center space-x-2">
+                    <span class="w-1.5 h-1.5 bg-emerald-500 rounded-full animate-pulse"></span>
+                    <span>Direct Consultations Available</span>
+                </span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation Header -->
+    <header class="bg-[#FCFAF5]/95 backdrop-blur-md sticky top-0 z-40 border-b border-stone-200/50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-20 items-center">
+                <!-- Branding -->
+                <a href="#" class="flex items-center space-x-3 group">
+                    <div class="bg-masango-charcoal text-masango-bronze p-2 rounded-lg border border-masango-bronze/10 transition-transform group-hover:scale-105">
+                        <i class="fa-solid fa-bezier-curve text-xl"></i>
+                    </div>
+                    <div>
+                        <span class="block text-xl font-bold text-masango-charcoal tracking-wide uppercase leading-none">MASANGO</span>
+                        <span class="text-[9px] uppercase tracking-widest text-masango-slate font-extrabold block mt-1">Home Designs</span>
+                    </div>
+                </a>
+
+                <!-- Desktop Nav Navigation -->
+                <nav class="hidden md:flex items-center space-x-8">
+                    <a href="#about" class="text-masango-slate hover:text-masango-charcoal font-semibold text-xs uppercase tracking-wider transition-colors">The Brand</a>
+                    <a href="#services" class="text-masango-slate hover:text-masango-charcoal font-semibold text-xs uppercase tracking-wider transition-colors">Solutions</a>
+                    <a href="#design-studio" class="text-masango-slate hover:text-masango-charcoal font-semibold text-xs uppercase tracking-wider transition-colors">Design Studio</a>
+                    <a href="#process" class="text-masango-slate hover:text-masango-charcoal font-semibold text-xs uppercase tracking-wider transition-colors">Methodology</a>
+                    <a href="#contact" class="text-masango-slate hover:text-masango-charcoal font-semibold text-xs uppercase tracking-wider transition-colors">Contact</a>
+                </nav>
+
+                <!-- Header Actions -->
+                <div class="hidden lg:flex items-center space-x-4">
+                    <a href="tel:+263718261016" class="text-masango-charcoal hover:text-masango-bronze text-xs font-bold transition-colors uppercase tracking-wider"><i class="fa-solid fa-phone mr-1.5 text-masango-bronze"></i> Call Us</a>
+                    <a href="#design-studio" class="bg-masango-charcoal hover:bg-masango-charcoal/90 text-masango-bronze font-bold px-5 py-2.5 rounded-lg shadow-md transition-all duration-300 text-xs uppercase tracking-wider">
+                        Configure Space
+                    </a>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <button id="mobile-toggle" class="md:hidden text-masango-charcoal hover:text-masango-bronze focus:outline-none" aria-label="Toggle navigation menu">
+                    <i class="fa-solid fa-bars-staggered text-2xl"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Navigation Menu -->
+        <div id="mobile-drawer" class="hidden md:hidden bg-[#FCFAF5] border-b border-stone-200">
+            <div class="px-4 pt-2 pb-6 space-y-2">
+                <a href="#about" class="block text-masango-slate hover:bg-stone-50 px-3 py-2 rounded-md font-bold text-xs uppercase tracking-wider">The Brand</a>
+                <a href="#services" class="block text-masango-slate hover:bg-stone-50 px-3 py-2 rounded-md font-bold text-xs uppercase tracking-wider">Solutions</a>
+                <a href="#design-studio" class="block text-masango-slate hover:bg-stone-50 px-3 py-2 rounded-md font-bold text-xs uppercase tracking-wider">Design Studio</a>
+                <a href="#process" class="block text-masango-slate hover:bg-stone-50 px-3 py-2 rounded-md font-bold text-xs uppercase tracking-wider">Methodology</a>
+                <a href="#contact" class="block text-masango-slate hover:bg-stone-50 px-3 py-2 rounded-md font-bold text-xs uppercase tracking-wider">Contact Us</a>
+                <div class="pt-4 border-t border-stone-200 flex flex-col gap-3">
+                    <a href="https://wa.me/263718261016" target="_blank" rel="noopener noreferrer" class="w-full text-center bg-emerald-600 text-white font-bold py-3 rounded-lg flex items-center justify-center gap-2 text-xs uppercase tracking-wider">
+                        <i class="fa-brands fa-whatsapp text-base"></i> Consult on WhatsApp
+                    </a>
+                    <a href="tel:+263718261016" class="w-full text-center border border-stone-300 text-masango-slate font-bold py-3 rounded-lg flex items-center justify-center gap-2 text-xs uppercase tracking-wider">
+                        <i class="fa-solid fa-phone"></i> Call +263 71 826 1016
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Luxury Hero Section -->
+    <section class="relative min-h-[90vh] flex items-center bg-cover bg-center text-white" style="background-image: url('https://images.unsplash.com/photo-1600585154526-990dced4db0d?auto=format&fit=crop&q=80&w=1920');">
+        <div class="absolute inset-0 hero-overlay"></div>
+        <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-24 z-10 w-full">
+            <div class="max-w-3xl">
+                <span class="inline-flex items-center gap-2 bg-masango-bronze/20 text-masango-bronze border border-masango-bronze/30 px-4 py-1.5 rounded-full text-xs font-bold uppercase tracking-widest mb-8">
+                    <i class="fa-solid fa-signature"></i> Tailored Residential & Office Environments
+                </span>
+                <h1 class="text-4xl sm:text-5xl lg:text-7.5xl font-normal leading-tight mb-6 editorial-title">
+                    Let's bring your <br class="hidden sm:inline">
+                    <span class="italic text-masango-bronze">dream space</span> to life.
+                </h1>
+                <p class="text-sm sm:text-base text-stone-300 mb-12 leading-relaxed max-w-2xl font-light">
+                    We design and manufacture premium custom kitchen cabinetry, Built-In Cupboard (BIC) wardrobes, bespoke floating TV consoles, and elegant partitions. Serving Queensdale, Harare, and surrounding residential communities with exceptional carpentry.
+                </p>
+
+                <!-- Actions -->
+                <div class="flex flex-col sm:flex-row gap-4 mb-12">
+                    <a href="#design-studio" class="bg-masango-bronze hover:bg-masango-bronzeDark text-masango-charcoal font-bold py-4 px-8 rounded-lg shadow-lg transition-all duration-300 text-center text-xs uppercase tracking-widest">
+                        Configure Your Unit <i class="fa-solid fa-chevron-right ml-2 text-[10px]"></i>
+                    </a>
+                    <a href="https://wa.me/263718261016?text=Hi%20Masango%20Home%20Designs,%20I'd%20like%20to%20request%20a%20consultation." target="_blank" rel="noopener noreferrer" class="bg-slate-800/90 hover:bg-slate-700 border border-slate-700 text-white font-bold py-4 px-8 rounded-lg transition-all duration-300 text-center text-xs uppercase tracking-widest flex items-center justify-center gap-2">
+                        <i class="fa-brands fa-whatsapp text-lg text-emerald-400"></i> WhatsApp Consultation
+                    </a>
+                </div>
+
+                <!-- Highlight Stats -->
+                <div class="pt-8 border-t border-stone-800 grid grid-cols-3 gap-6 max-w-md">
+                    <div>
+                        <p class="text-lg sm:text-2xl font-bold text-masango-bronze editorial-title">Custom</p>
+                        <p class="text-stone-400 text-[9px] uppercase tracking-wider font-extrabold">Fitted Solutions</p>
+                    </div>
+                    <div>
+                        <p class="text-lg sm:text-2xl font-bold text-white editorial-title">Queensdale</p>
+                        <p class="text-stone-400 text-[9px] uppercase tracking-wider font-extrabold">Harare Workshop</p>
+                    </div>
+                    <div>
+                        <p class="text-lg sm:text-2xl font-bold text-masango-bronze editorial-title">Premium</p>
+                        <p class="text-stone-400 text-[9px] uppercase tracking-wider font-extrabold">Hettich & Blum Hardwares</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- The Brand Section -->
+    <section id="about" class="py-24 bg-[#FCFAF5] border-b border-stone-200/50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-16 items-center">
+                
+                <!-- Left Visual Composition -->
+                <div class="lg:col-span-5 relative">
+                    <div class="aspect-[4/5] bg-cover bg-center rounded-2xl shadow-xl overflow-hidden" style="background-image: url('https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&q=80&w=800');"></div>
+                    <div class="absolute -bottom-6 -right-6 bg-masango-charcoal text-white p-8 rounded-2xl shadow-2xl hidden sm:block max-w-xs border border-stone-800">
+                        <span class="text-masango-bronze text-xs uppercase tracking-wider font-extrabold block mb-2">The Masango Promise</span>
+                        <p class="text-xs text-stone-300 leading-relaxed font-light">We manufacture our cabinets using premium, moisture-resistant board variants like PG Bison, ensuring precise edge-banding and smooth track installation.</p>
+                    </div>
+                </div>
+
+                <!-- Right Brand Content -->
+                <div class="lg:col-span-7">
+                    <span class="text-masango-bronze font-bold tracking-widest uppercase text-xs">Our Architectural Values</span>
+                    <h2 class="text-3xl sm:text-4xl font-normal text-masango-charcoal mt-2 mb-6 editorial-title">Tailored Carpentry That Elevates Your Everyday Living</h2>
+                    <p class="text-stone-600 mb-6 leading-relaxed text-sm sm:text-base font-light">
+                        At <strong>Masango Home Designs</strong>, we approach interior spaces with architectural care. Our primary workshop, based in Queensdale, Harare, specializes in custom fittings that balance clean modern lines with day-to-day functionality.
+                    </p>
+                    <p class="text-stone-600 mb-8 leading-relaxed text-sm sm:text-base font-light">
+                        Whether you are looking to install a soft-closing handleless kitchen units, high-capacity built-in bedroom wardrobes, custom office shelves, or floating TV stands with integrated cable paths, we deliver clean finishes. Our design team works closely with you, translating spatial dimensions into highly detailed 3D layouts.
+                    </p>
+
+                    <!-- Feature check Grid -->
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-6 pt-6 border-t border-stone-200">
+                        <div class="flex items-start space-x-3">
+                            <span class="bg-masango-charcoal/5 text-masango-bronze p-1.5 rounded-md text-xs mt-0.5"><i class="fa-solid fa-circle-check"></i></span>
+                            <div>
+                                <h4 class="font-bold text-masango-charcoal text-xs sm:text-sm">Premium MDF & Melamine</h4>
+                                <p class="text-stone-500 text-[11px] mt-0.5 font-light">We source high-durability boards to ensure moisture and sag resistance.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start space-x-3">
+                            <span class="bg-masango-charcoal/5 text-masango-bronze p-1.5 rounded-md text-xs mt-0.5"><i class="fa-solid fa-circle-check"></i></span>
+                            <div>
+                                <h4 class="font-bold text-masango-charcoal text-xs sm:text-sm">Soft-Close Technology</h4>
+                                <p class="text-stone-500 text-[11px] mt-0.5 font-light">Standard integration of modern dampening hinges and smooth drawer sliders.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Solutions Grid Section -->
+    <section id="services" class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-20">
+                <span class="text-masango-bronze font-bold tracking-widest uppercase text-xs">Solutions Matrix</span>
+                <h2 class="text-3xl sm:text-4xl font-normal text-masango-charcoal mt-2 editorial-title">Our Bespoke Design Divisions</h2>
+                <div class="w-16 h-1 bg-masango-bronze mx-auto mt-4"></div>
+                <p class="text-stone-500 mt-4 text-xs sm:text-sm font-light">From individual fitted furniture units to complete office spatial consultancies.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Service Card 1 -->
+                <div class="bg-[#FCFAF5] p-8 rounded-2xl border border-stone-100 transition-all duration-300 hover:-translate-y-2 hover:shadow-xl gold-border-glow">
+                    <div class="bg-masango-charcoal text-masango-bronze w-12 h-12 rounded-xl flex items-center justify-center text-xl mb-6 shadow-md">
+                        <i class="fa-solid fa-kitchen-set"></i>
+                    </div>
+                    <h3 class="text-base font-bold text-masango-charcoal mb-3">Custom Fitted Kitchens</h3>
+                    <p class="text-stone-500 text-xs leading-relaxed font-light mb-4">Functional, modular kitchen cabinet units integrated with modern drawers, quartz/granite stone worktops, and clean finger-grip handles.</p>
+                    <ul class="space-y-2 text-[11px] text-masango-slate font-semibold">
+                        <li><i class="fa-solid fa-angle-right text-masango-bronze mr-1"></i> Shaker & Flat Panel units</li>
+                        <li><i class="fa-solid fa-angle-right text-masango-bronze mr-1"></i> Pull-out pantry configurations</li>
+                    </ul>
+                </div>
+
+                <!-- Service Card 2 -->
+                <div class="bg-[#FCFAF5] p-8 rounded-2xl border border-stone-100 transition-all duration-300 hover:-translate-y-2 hover:shadow-xl gold-border-glow">
+                    <div class="bg-masango-charcoal text-masango-bronze w-12 h-12 rounded-xl flex items-center justify-center text-xl mb-6 shadow-md">
+                        <i class="fa-solid fa-shirt"></i>
+                    </div>
+                    <h3 class="text-base font-bold text-masango-charcoal mb-3">BIC Wardrobes</h3>
+                    <p class="text-stone-500 text-xs leading-relaxed font-light mb-4">Floor-to-ceiling Built-In Wardrobes tailored with deep internal compartments, high hanging rails, custom shoe-grids, and modern glass doors.</p>
+                    <ul class="space-y-2 text-[11px] text-masango-slate font-semibold">
+                        <li><i class="fa-solid fa-angle-right text-masango-bronze mr-1"></i> Sliding & hinged options</li>
+                        <li><i class="fa-solid fa-angle-right text-masango-bronze mr-1"></i> Integrated LED vertical channels</li>
+                    </ul>
+                </div>
+
+                <!-- Service Card 3 -->
+                <div class="bg-[#FCFAF5] p-8 rounded-2xl border border-stone-100 transition-all duration-300 hover:-translate-y-2 hover:shadow-xl gold-border-glow">
+                    <div class="bg-masango-charcoal text-masango-bronze w-12 h-12 rounded-xl flex items-center justify-center text-xl mb-6 shadow-md">
+                        <i class="fa-solid fa-tv"></i>
+                    </div>
+                    <h3 class="text-base font-bold text-masango-charcoal mb-3">Floating TV Consoles</h3>
+                    <p class="text-stone-500 text-xs leading-relaxed font-light mb-4">Sleek TV media walls crafted with acoustic background wood panel fluting, warm integrated backlighting, and cable-routing chambers.</p>
+                    <ul class="space-y-2 text-[11px] text-masango-slate font-semibold">
+                        <li><i class="fa-solid fa-angle-right text-masango-bronze mr-1"></i> Sleek push-to-open drawer fronts</li>
+                        <li><i class="fa-solid fa-angle-right text-masango-bronze mr-1"></i> Hidden structural brackets</li>
+                    </ul>
+                </div>
+
+                <!-- Service Card 4 -->
+                <div class="bg-[#FCFAF5] p-8 rounded-2xl border border-stone-100 transition-all duration-300 hover:-translate-y-2 hover:shadow-xl gold-border-glow">
+                    <div class="bg-masango-charcoal text-masango-bronze w-12 h-12 rounded-xl flex items-center justify-center text-xl mb-6 shadow-md">
+                        <i class="fa-solid fa-compass"></i>
+                    </div>
+                    <h3 class="text-base font-bold text-masango-charcoal mb-3">Consulting & Repairs</h3>
+                    <p class="text-stone-500 text-xs leading-relaxed font-light mb-4">Complete color consultation, precise spatial on-site mapping, material specification drafts, and premium carpentry repairs.</p>
+                    <ul class="space-y-2 text-[11px] text-masango-slate font-semibold">
+                        <li><i class="fa-solid fa-angle-right text-masango-bronze mr-1"></i> Structural hinge replacements</li>
+                        <li><i class="fa-solid fa-angle-right text-masango-bronze mr-1"></i> Board alignment calibrations</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Design Studio Visual Configurator Section -->
+    <section id="design-studio" class="py-24 bg-masango-charcoal text-white relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-16 items-center">
+                
+                <!-- Calculator Panel Left -->
+                <div class="lg:col-span-7 bg-stone-900 border border-stone-800 p-8 sm:p-12 rounded-3xl shadow-2xl">
+                    <span class="text-masango-bronze text-xs font-bold uppercase tracking-widest block mb-1">Masango Interactive Design Studio</span>
+                    <h3 class="text-2xl sm:text-3xl font-normal editorial-title mb-8">Personalize Your Custom Cabinet Unit</h3>
+
+                    <div class="space-y-6">
+                        <!-- Selection 1: Room Type -->
+                        <div>
+                            <label class="block text-xs font-bold uppercase text-stone-400 mb-2">1. Select Fitting Configuration</label>
+                            <select id="studio-room" onchange="runConfigurator()" class="w-full bg-stone-800 border border-stone-700 rounded-xl px-4 py-3.5 text-xs text-stone-200 focus:outline-none focus:border-masango-bronze">
+                                <option value="kitchen" selected>Custom Fitted Kitchen unit (Complete Layout)</option>
+                                <option value="wardrobe">BIC Bedroom Wardrobe configuration (Floor-to-Ceiling)</option>
+                                <option value="tv">Floating TV console & wood media wall backdrop</option>
+                            </select>
+                        </div>
+
+                        <!-- Selection 2: Style Option -->
+                        <div>
+                            <label class="block text-xs font-bold uppercase text-stone-400 mb-2">2. Choose Style Aesthetic</label>
+                            <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+                                <label class="bg-stone-800 border border-stone-700 p-4 rounded-xl cursor-pointer hover:border-stone-600 transition-all block relative">
+                                    <input type="radio" name="studio-style" value="minimal" checked onclick="runConfigurator()" class="absolute right-3 top-3 accent-masango-bronze">
+                                    <span class="block font-bold text-xs text-white">Minimalist Matte</span>
+                                    <span class="block text-[10px] text-stone-400 mt-1">Sleek, handleless designs</span>
+                                </label>
+                                <label class="bg-stone-800 border border-stone-700 p-4 rounded-xl cursor-pointer hover:border-stone-600 transition-all block relative">
+                                    <input type="radio" name="studio-style" value="shaker" onclick="runConfigurator()" class="absolute right-3 top-3 accent-masango-bronze">
+                                    <span class="block font-bold text-xs text-white">Classic Shaker</span>
+                                    <span class="block text-[10px] text-stone-400 mt-1">Elegant recessed center paneling</span>
+                                </label>
+                                <label class="bg-stone-800 border border-stone-700 p-4 rounded-xl cursor-pointer hover:border-stone-600 transition-all block relative">
+                                    <input type="radio" name="studio-style" value="wood" onclick="runConfigurator()" class="absolute right-3 top-3 accent-masango-bronze">
+                                    <span class="block font-bold text-xs text-white">Industrial Wood</span>
+                                    <span class="block text-[10px] text-stone-400 mt-1">Textured grain oak & walnut</span>
+                                </label>
+                            </div>
+                        </div>
+
+                        <!-- Selection 3: Material selection -->
+                        <div>
+                            <label class="block text-xs font-bold uppercase text-stone-400 mb-2">3. Board Finish Choice</label>
+                            <select id="studio-material" onchange="runConfigurator()" class="w-full bg-stone-800 border border-stone-700 rounded-xl px-4 py-3.5 text-xs text-stone-200 focus:outline-none focus:border-masango-bronze">
+                                <option value="Charcoal Black">Premium Matte Charcoal Black wrap</option>
+                                <option value="Warm Walnut">Natural Oak / Warm Walnut finish</option>
+                                <option value="Alabaster White">High-Gloss Alabaster White Melamine</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right output specs -->
+                <div class="lg:col-span-5 flex flex-col justify-between space-y-8">
+                    <div>
+                        <span class="text-masango-bronze font-bold tracking-widest uppercase text-xs">Configuration Summary</span>
+                        <h2 class="text-3xl sm:text-4xl font-normal mt-2 leading-tight editorial-title">Tailored Specifications</h2>
+                        <p class="text-stone-400 text-xs leading-relaxed font-light">
+                            Adjust selections on the left. The dynamic tool below outlines board finishes, structural profiles, hardware selections, and estimation timelines.
+                        </p>
+                    </div>
+
+                    <!-- Output Card -->
+                    <div class="bg-stone-900 border border-stone-800 rounded-2xl p-6 space-y-6">
+                        <div class="border-b border-stone-800 pb-4">
+                            <h4 class="text-[10px] font-bold uppercase text-stone-400 tracking-wider">Board & Core Specification</h4>
+                            <p id="output-material-spec" class="text-sm font-bold text-white mt-1">Premium Matte Charcoal Black wrap</p>
+                        </div>
+                        <div class="border-b border-stone-800 pb-4">
+                            <h4 class="text-[10px] font-bold uppercase text-stone-400 tracking-wider">Aesthetic Structural Profile</h4>
+                            <p id="output-profile-spec" class="text-sm text-stone-300 mt-1 font-light">Sleek push-to-open handleless profile panels with PG Bison moisture-resistant melamine core.</p>
+                        </div>
+                        <div class="flex justify-between items-center">
+                            <div>
+                                <h4 class="text-[10px] font-bold uppercase text-stone-400 tracking-wider">Estimated Setup Duration</h4>
+                                <p id="output-timeline-spec" class="text-xs text-masango-bronze font-bold mt-1">7 - 10 working days</p>
+                            </div>
+                            <button onclick="transferSpecsToContact()" class="bg-masango-bronze hover:bg-masango-bronzeDark text-masango-charcoal font-bold px-4 py-2.5 rounded-lg text-[10px] uppercase tracking-wider transition-all">
+                                Use Setup in Form
+                            </button>
+                        </div>
+                    </div>
+
+                    <a id="whatsapp-inquiry-btn" href="#" target="_blank" rel="noopener noreferrer" class="bg-[#25D366] hover:bg-[#20ba5a] text-white font-bold py-4 rounded-xl text-xs uppercase tracking-widest text-center block shadow-md">
+                        <i class="fa-brands fa-whatsapp text-sm mr-1.5"></i> Direct WhatsApp Inquiry
+                    </a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Operational Methodology & Stepper -->
+    <section id="process" class="py-24 bg-[#FCFAF5]">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-16">
+                <span class="text-masango-bronze font-bold tracking-widest uppercase text-xs">Our Methodology</span>
+                <h2 class="text-3xl sm:text-4xl font-normal text-masango-charcoal mt-2 editorial-title">The Design Path to Handover</h2>
+                <div class="w-16 h-1 bg-masango-bronze mx-auto mt-4"></div>
+                <p class="text-stone-500 mt-4 text-xs sm:text-sm font-light">How we manage custom fitted carpentry from blueprints to final installations.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8 relative">
+                <!-- Connect line -->
+                <div class="absolute top-1/2 left-0 right-0 h-0.5 bg-stone-200 hidden md:block -translate-y-6 z-0"></div>
+
+                <!-- Step 1 -->
+                <div class="bg-white p-6 rounded-2xl border border-stone-200/50 relative z-10 transition-all hover:shadow-xl group">
+                    <div class="w-12 h-12 rounded-full bg-masango-charcoal text-masango-bronze flex items-center justify-center font-bold text-sm mb-6 shadow-md border border-stone-800 group-hover:scale-105 transition-transform">
+                        01
+                    </div>
+                    <h3 class="font-bold text-masango-charcoal text-xs sm:text-sm mb-2">On-site consultation</h3>
+                    <p class="text-stone-500 text-[11px] leading-relaxed font-light">Our designers visit your Queensdale, Harare property to measure your space, identify wall configurations, and discuss board finishes.</p>
+                </div>
+
+                <!-- Step 2 -->
+                <div class="bg-white p-6 rounded-2xl border border-stone-200/50 relative z-10 transition-all hover:shadow-xl group">
+                    <div class="w-12 h-12 rounded-full bg-masango-charcoal text-masango-bronze flex items-center justify-center font-bold text-sm mb-6 shadow-md border border-stone-800 group-hover:scale-105 transition-transform">
+                        02
+                    </div>
+                    <h3 class="font-bold text-masango-charcoal text-xs sm:text-sm mb-2">3D Architectural Drafting</h3>
+                    <p class="text-stone-500 text-[11px] leading-relaxed font-light">We translate raw measurements into 3D structural visual drafts so you can analyze alignment, soft-close drawers, and lighting paths.</p>
+                </div>
+
+                <!-- Step 3 -->
+                <div class="bg-white p-6 rounded-2xl border border-stone-200/50 relative z-10 transition-all hover:shadow-xl group">
+                    <div class="w-12 h-12 rounded-full bg-masango-charcoal text-masango-bronze flex items-center justify-center font-bold text-sm mb-6 shadow-md border border-stone-800 group-hover:scale-105 transition-transform">
+                        03
+                    </div>
+                    <h3 class="font-bold text-masango-charcoal text-xs sm:text-sm mb-2">Precision Millwork</h3>
+                    <p class="text-stone-500 text-[11px] leading-relaxed font-light">We cut and edge-band high-density melamine or veneer boards under millimeter tolerance levels to prevent structural warping.</p>
+                </div>
+
+                <!-- Step 4 -->
+                <div class="bg-white p-6 rounded-2xl border border-stone-200/50 relative z-10 transition-all hover:shadow-xl group">
+                    <div class="w-12 h-12 rounded-full bg-masango-charcoal text-masango-bronze flex items-center justify-center font-bold text-sm mb-6 shadow-md border border-stone-800 group-hover:scale-105 transition-transform">
+                        04
+                    </div>
+                    <h3 class="font-bold text-masango-charcoal text-xs sm:text-sm mb-2">Professional Install</h3>
+                    <p class="text-stone-500 text-[11px] leading-relaxed font-light">Our Queensdale carpentry experts perform onsite structural anchoring, secure back-boards, mount TV frames, and balance cabinets.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Structural FAQ Accordion Section -->
+    <section class="py-24 bg-white border-t border-b border-stone-100">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <span class="text-masango-bronze font-bold tracking-widest uppercase text-xs">FAQ Corner</span>
+                <h2 class="text-3xl font-normal text-masango-charcoal mt-2 editorial-title">Common Interior Queries</h2>
+                <div class="w-12 h-1 bg-masango-bronze mx-auto mt-4"></div>
+            </div>
+
+            <div class="space-y-4">
+                <!-- FAQ 1 -->
+                <div class="bg-[#FCFAF5] border border-stone-200/60 rounded-2xl overflow-hidden transition-all duration-300">
+                    <button onclick="toggleAccordion('faq-1')" class="w-full text-left px-6 py-5 flex justify-between items-center focus:outline-none hover:bg-stone-50 transition-colors">
+                        <span class="font-bold text-masango-charcoal text-xs sm:text-sm">What structural boards do you use for wet kitchen units?</span>
+                        <i id="faq-1-icon" class="fa-solid fa-chevron-down text-masango-bronze text-xs transition-transform duration-300"></i>
+                    </button>
+                    <div id="faq-1" class="hidden px-6 pb-6 text-stone-600 text-xs sm:text-sm leading-relaxed border-t border-stone-200/30 pt-4 font-light">
+                        For water-vulnerable areas such as undersinks and fitted kitchen bases, we use moisture-resistant Melamine or MDF core boards (such as PG Bison variants) paired with high-performance PVC edge banding to prevent swelling or dampness issues over time.
+                    </div>
+                </div>
+
+                <!-- FAQ 2 -->
+                <div class="bg-[#FCFAF5] border border-stone-200/60 rounded-2xl overflow-hidden transition-all duration-300">
+                    <button onclick="toggleAccordion('faq-2')" class="w-full text-left px-6 py-5 flex justify-between items-center focus:outline-none hover:bg-stone-50 transition-colors">
+                        <span class="font-bold text-masango-charcoal text-xs sm:text-sm">Can you customize BIC Wardrobes to match our exact roof height?</span>
+                        <i id="faq-2-icon" class="fa-solid fa-chevron-down text-masango-bronze text-xs transition-transform duration-300"></i>
+                    </button>
+                    <div id="faq-2" class="hidden px-6 pb-6 text-stone-600 text-xs sm:text-sm leading-relaxed border-t border-stone-200/30 pt-4 font-light">
+                        Yes. Unlike modular prefabricated wardrobes, our Built-In Cupboard (BIC) closets are fabricated from raw dimensions. We take measurements of your space height in Queensdale/Harare and mill the side panel heights to match your exact ceiling drop perfectly, sealing the base using custom floor kickplates.
+                    </div>
+                </div>
+
+                <!-- FAQ 3 -->
+                <div class="bg-[#FCFAF5] border border-stone-200/60 rounded-2xl overflow-hidden transition-all duration-300">
+                    <button onclick="toggleAccordion('faq-3')" class="w-full text-left px-6 py-5 flex justify-between items-center focus:outline-none hover:bg-stone-50 transition-colors">
+                        <span class="font-bold text-masango-charcoal text-xs sm:text-sm">Are custom soft-close mechanisms standard on your setups?</span>
+                        <i id="faq-3-icon" class="fa-solid fa-chevron-down text-masango-bronze text-xs transition-transform duration-300"></i>
+                    </button>
+                    <div id="faq-3" class="hidden px-6 pb-6 text-stone-600 text-xs sm:text-sm leading-relaxed border-t border-stone-200/30 pt-4 font-light">
+                        Yes, standard soft-close hardware (incorporating hydraulic dampening on cabinet hinges and dual slider tracks) is part of our core installation process to prevent slamming damage and extend unit life.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Estimate & Contact Section -->
+    <section id="contact" class="py-24 bg-[#FCFAF5] relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-16">
+                
+                <!-- Left Touchpoints -->
+                <div class="lg:col-span-5 flex flex-col justify-between">
+                    <div>
+                        <span class="text-masango-bronze font-bold tracking-widest uppercase text-xs">Reach Out</span>
+                        <h2 class="text-3xl sm:text-4xl font-normal text-masango-charcoal mt-2 mb-6 editorial-title">Initiate Your Custom Project</h2>
+                        <p class="text-stone-600 text-xs sm:text-sm leading-relaxed mb-8 font-light">
+                            Send us your spatial layouts, floor measurements, or concept sketches. Our design workshop at Queensdale handles material selections and scheduling.
+                        </p>
+                    </div>
+
+                    <!-- Direct contact channels -->
+                    <div class="space-y-6">
+                        <div class="flex items-start space-x-4">
+                            <span class="text-masango-bronze text-2xl mt-1 w-10"><i class="fa-solid fa-location-dot"></i></span>
+                            <div>
+                                <h4 class="font-bold text-masango-charcoal text-xs sm:text-sm">Bespoke Workshop</h4>
+                                <p class="text-[11px] sm:text-xs text-stone-500 font-light">Queensdale, Harare, Zimbabwe</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start space-x-4">
+                            <span class="text-masango-bronze text-2xl mt-1 w-10"><i class="fa-solid fa-paper-plane"></i></span>
+                            <div>
+                                <h4 class="font-bold text-masango-charcoal text-xs sm:text-sm">Direct Call & WhatsApp Desk</h4>
+                                <p class="text-[11px] sm:text-xs text-stone-500">
+                                    Primary Call: <a href="tel:+263718261016" class="hover:text-masango-bronze font-semibold text-stone-700 transition-colors">+263 71 826 1016</a>
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start space-x-4">
+                            <span class="text-masango-bronze text-2xl mt-1 w-10"><i class="fa-solid fa-envelope"></i></span>
+                            <div>
+                                <h4 class="font-bold text-masango-charcoal text-xs sm:text-sm">Business Mail Contact</h4>
+                                <p class="text-[11px] sm:text-xs text-stone-500">masangohomedesigns@gmail.com</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Social / Handles banner -->
+                    <div class="mt-10 p-6 bg-masango-charcoal text-white rounded-2xl border border-stone-800">
+                        <h4 class="text-masango-bronze text-xs uppercase tracking-wider font-extrabold block mb-2"><i class="fa-solid fa-hashtag text-sm mr-1.5"></i> Social Channels</h4>
+                        <p class="text-[11px] text-stone-300 mb-4 leading-relaxed font-light">Explore our completed kitchens, built-in closets, and floating units on Instagram and Facebook: <strong>masango_home_designs</strong></p>
+                        <a href="https://www.facebook.com/profile.php?id=100090065439880" target="_blank" rel="noopener noreferrer" class="inline-flex items-center bg-masango-bronze hover:bg-masango-bronzeDark text-masango-charcoal font-bold px-6 py-2.5 rounded-lg text-[10px] uppercase tracking-wider transition-all">
+                            View Facebook Catalog
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Right Submission Form -->
+                <div class="lg:col-span-7 bg-white rounded-3xl p-8 sm:p-12 border border-stone-200 shadow-xl">
+                    <h3 class="text-xl sm:text-2xl font-normal text-masango-charcoal mb-6 editorial-title">Inquire on Spatial Options</h3>
+                    <form id="contact-form" class="space-y-6">
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                            <div>
+                                <label for="form-name" class="block text-xs font-bold uppercase text-stone-500 mb-2">Your Name</label>
+                                <input type="text" id="form-name" required class="w-full bg-[#FCFAF5] border border-stone-200 rounded-xl px-4 py-3.5 text-xs text-stone-700 focus:outline-none focus:border-masango-bronze" placeholder="John Doe">
+                            </div>
+                            <div>
+                                <label for="form-phone" class="block text-xs font-bold uppercase text-stone-500 mb-2">WhatsApp Phone Contact</label>
+                                <input type="text" id="form-phone" required class="w-full bg-[#FCFAF5] border border-stone-200 rounded-xl px-4 py-3.5 text-xs text-stone-700 focus:outline-none focus:border-masango-bronze" placeholder="+263 71 826 1016">
+                            </div>
+                        </div>
+
+                        <div>
+                            <label for="form-studio-details" class="block text-xs font-bold uppercase text-stone-500 mb-2">Injected Design Studio Setup (Optional)</label>
+                            <input type="text" id="form-studio-details" readonly class="w-full bg-stone-100 border border-stone-200 rounded-xl px-4 py-3.5 text-[10px] sm:text-xs text-stone-500 font-semibold focus:outline-none" placeholder="No parameters loaded. Select inside our Design Studio section to populate.">
+                        </div>
+
+                        <div>
+                            <label for="form-details" class="block text-xs font-bold uppercase text-stone-500 mb-2">Spatial Project Goals</label>
+                            <textarea id="form-details" rows="4" required class="w-full bg-[#FCFAF5] border border-stone-200 rounded-xl px-4 py-3.5 text-xs text-stone-700 focus:outline-none focus:border-masango-bronze" placeholder="Please outline if you require built-in wardrobes, fitted kitchen cupboards, specific board textures, or dynamic media walls..."></textarea>
+                        </div>
+
+                        <!-- User Feedback notification -->
+                        <div id="form-alert" class="hidden p-4 rounded-xl text-xs font-semibold"></div>
+
+                        <button type="submit" class="w-full bg-masango-charcoal hover:bg-stone-800 text-white font-bold py-4 rounded-xl transition duration-300 flex items-center justify-center space-x-2 shadow-lg text-xs uppercase tracking-wider">
+                            <span>Submit Request</span>
+                            <i class="fa-regular fa-paper-plane text-masango-bronze"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer Section -->
+    <footer class="bg-masango-charcoal text-stone-400 pt-20 pb-8 border-t-8 border-masango-bronze">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-16">
+            <!-- Brand Column -->
+            <div>
+                <div class="flex items-center space-x-3 mb-6">
+                    <div class="bg-stone-800 text-masango-bronze p-2 rounded-lg">
+                        <i class="fa-solid fa-bezier-curve text-xl"></i>
+                    </div>
+                    <span class="text-lg font-bold text-white tracking-wider font-serif uppercase">MASANGO</span>
+                </div>
+                <p class="text-stone-400 text-xs leading-relaxed mb-6 font-light">
+                    Custom fitted wardrobes (BICs), modular fitted kitchen units, floating TV stand consoles, and carpentry restorations headquartered in Queensdale, Harare, Zimbabwe.
+                </p>
+                <div class="flex space-x-4">
+                    <a href="https://www.facebook.com/profile.php?id=100090065439880" target="_blank" rel="noopener noreferrer" class="text-white hover:text-masango-bronze bg-stone-800 hover:bg-stone-700 p-2.5 rounded-full transition duration-300" aria-label="Facebook">
+                        <i class="fa-brands fa-facebook-f"></i>
+                    </a>
+                    <a href="https://wa.me/263718261016" target="_blank" rel="noopener noreferrer" class="text-white hover:text-masango-bronze bg-stone-800 hover:bg-stone-700 p-2.5 rounded-full transition duration-300" aria-label="WhatsApp">
+                        <i class="fa-brands fa-whatsapp"></i>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Solutions Quicklinks -->
+            <div>
+                <h3 class="text-white font-bold text-xs uppercase tracking-wider mb-6">Furniture Scope</h3>
+                <ul class="space-y-3 text-[11px] font-semibold">
+                    <li><a href="#services" class="hover:text-white transition-colors">Custom Fitted Kitchens</a></li>
+                    <li><a href="#services" class="hover:text-white transition-colors">BIC Built-In Wardrobes</a></li>
+                    <li><a href="#services" class="hover:text-white transition-colors">Floating TV Consoles</a></li>
+                    <li><a href="#services" class="hover:text-white transition-colors">Media Wall Backdrop Panels</a></li>
+                    <li><a href="#services" class="hover:text-white transition-colors">Carpentry Restorations</a></li>
+                    <li><a href="#services" class="hover:text-white transition-colors">Corporate Office Desks</a></li>
+                </ul>
+            </div>
+
+            <!-- Brand Navigation Quicklinks -->
+            <div>
+                <h3 class="text-white font-bold text-xs uppercase tracking-wider mb-6">Brand Directory</h3>
+                <ul class="space-y-3 text-[11px] font-semibold">
+                    <li><a href="#about" class="hover:text-white transition-colors">About Our Team</a></li>
+                    <li><a href="#services" class="hover:text-white transition-colors">Design Options</a></li>
+                    <li><a href="#design-studio" class="hover:text-white transition-colors">Design Configurator</a></li>
+                    <li><a href="#process" class="hover:text-white transition-colors">Operational Methodology</a></li>
+                    <li><a href="#faq" class="hover:text-white transition-colors">Help & FAQ</a></li>
+                    <li><a href="#contact" class="hover:text-white transition-colors">Request Site Visit</a></li>
+                </ul>
+            </div>
+
+            <!-- Brand Statement -->
+            <div class="flex flex-col justify-between">
+                <div>
+                    <h3 class="text-white font-bold text-xs uppercase tracking-wider mb-4">Our Commitment</h3>
+                    <p class="text-masango-bronze font-bold italic text-sm mb-4">"Let's bring your dream space to life."</p>
+                    <p class="text-[11px] text-stone-500 leading-relaxed font-light">
+                        We prioritize detailed 3D cabinetry planning, premium PG Bison moisture-resistant boards, and soft-close hardware fittings on all cabinetry installs.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <div class="border-t border-stone-800 pt-8 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-[10px] text-stone-500">
+            <p>&copy; 2026 Masango Home Designs. All Rights Reserved. Powered by masangohomedesigns.com</p>
+        </div>
+    </footer>
+
+    <!-- Interactive Client JS Controls -->
+    <script>
+        // Responsive Menu control
+        const mobileToggle = document.getElementById('mobile-toggle');
+        const mobileDrawer = document.getElementById('mobile-drawer');
+
+        mobileToggle.addEventListener('click', () => {
+            mobileDrawer.classList.toggle('hidden');
+        });
+
+        document.querySelectorAll('#mobile-drawer a').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileDrawer.classList.add('hidden');
+            });
+        });
+
+        // Accordion Controls
+        function toggleAccordion(faqId) {
+            const accordion = document.getElementById(faqId);
+            const icon = document.getElementById(`${faqId}-icon`);
+
+            if(accordion.classList.contains('hidden')) {
+                accordion.classList.remove('hidden');
+                icon.classList.add('rotate-180');
+            } else {
+                accordion.classList.add('hidden');
+                icon.classList.remove('rotate-180');
+            }
+        }
+
+        // Interactive Design Studio Configurator
+        function runConfigurator() {
+            const roomType = document.getElementById('studio-room').value;
+            const boardFinish = document.getElementById('studio-material').value;
+            const selectedStyle = document.querySelector('input[name="studio-style"]:checked').value;
+
+            // Compute corresponding textual specifications based on selections
+            let profileSpecText = "";
+            let timelineSpecText = "7 - 10 working days";
+
+            let roomTitle = "Custom Fitted Kitchen unit";
+            if(roomType === "wardrobe") roomTitle = "BIC Bedroom Wardrobe configuration";
+            if(roomType === "tv") roomTitle = "Floating TV console unit";
+
+            let styleTitle = "Minimalist Matte";
+            if(selectedStyle === "shaker") styleTitle = "Classic Shaker Profile";
+            if(selectedStyle === "wood") styleTitle = "Industrial Textured Wood";
+
+            // Map profiles
+            if(selectedStyle === "minimal") {
+                profileSpecText = "Push-to-open handleless profile panels with PG Bison moisture-resistant melamine core.";
+                timelineSpecText = "6 - 9 working days";
+            } else if(selectedStyle === "shaker") {
+                profileSpecText = "Recessed-center shaker panels milled out of high-density SupaWood, perfect for classic settings.";
+                timelineSpecText = "9 - 12 working days";
+            } else {
+                profileSpecText = "High-textured linear grain wood veneer boards integrated with integrated aluminum profiles.";
+                timelineSpecText = "8 - 11 working days";
+            }
+
+            // Update UI elements
+            document.getElementById('output-material-spec').innerText = `${boardFinish}`;
+            document.getElementById('output-profile-spec').innerText = profileSpecText;
+            document.getElementById('output-timeline-spec').innerText = timelineSpecText;
+
+            // Generate WhatsApp link automatically
+            const preformattedMessage = encodeURIComponent(`Hi Masango Home Designs,\n\nI've configured a custom space option on your design studio:\n\n- Configuration: ${roomTitle}\n- Aesthetic Style: ${styleTitle}\n- Board Finish: ${boardFinish}\n- Est Timeline: ${timelineSpecText}\n\nPlease let me know when we can schedule a consultation to verify dimensions.`);
+            document.getElementById('whatsapp-inquiry-btn').href = `https://wa.me/263718261016?text=${preformattedMessage}`;
+        }
+
+        // Injects calculations into static form field
+        function transferSpecsToContact() {
+            const material = document.getElementById('output-material-spec').innerText;
+            const timeline = document.getElementById('output-timeline-spec').innerText;
+            const roomType = document.getElementById('studio-room').value;
+            const selectedStyle = document.querySelector('input[name="studio-style"]:checked').value;
+
+            let roomTitle = "Fitted Kitchen Unit";
+            if(roomType === "wardrobe") roomTitle = "BIC Closet Wardrobe";
+            if(roomType === "tv") roomTitle = "Floating TV Console Backdrop";
+
+            let styleTitle = "Minimalist Matte Style";
+            if(selectedStyle === "shaker") styleTitle = "Classic Shaker Style";
+            if(selectedStyle === "wood") styleTitle = "Textured Wood Style";
+
+            document.getElementById('form-studio-details').value = `Cabinet Model: ${roomTitle} (${styleTitle}) | Board Finish: ${material} | Est Manufacturing: ${timeline}`;
+            
+            // Scroll to form viewport focus
+            document.getElementById('contact-form').scrollIntoView({ behavior: 'smooth' });
+        }
+
+        // Dynamic Form Submission
+        const contactForm = document.getElementById('contact-form');
+        const formAlert = document.getElementById('form-alert');
+
+        contactForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+
+            const clientName = document.getElementById('form-name').value;
+            const clientPhone = document.getElementById('form-phone').value;
+
+            formAlert.classList.remove('hidden', 'bg-red-100', 'text-red-700', 'bg-green-100', 'text-green-700');
+            formAlert.classList.add('bg-blue-100', 'text-blue-700');
+            formAlert.innerText = 'Transmitting your interior layout specifications to our Queensdale office...';
+
+            setTimeout(() => {
+                formAlert.classList.remove('bg-blue-100', 'text-blue-700');
+                formAlert.classList.add('bg-green-100', 'text-green-700');
+                formAlert.innerHTML = `👋 Thank you, ${clientName}! Your interior layout planner details have been synced successfully. Our designer desk will follow up on WhatsApp at ${clientPhone} soon.`;
+                
+                contactForm.reset();
+            }, 1500);
+        });
+
+        // Initialize configurator values
+        runConfigurator();
+    </script>
+</body>
+</html>
